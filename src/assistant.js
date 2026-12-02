@@ -142,7 +142,7 @@
       .then(function (r) { return r.json(); })
       .then(function (d) { render(q, d); })
       .catch(function () {
-        render(q, { kind: "handoff", answer: "I couldn't reach the assistant just now. Worth bringing to the monthly call." });
+        render(q, { kind: "handoff", answer: "I couldn't reach the assistant just now. Worth bringing to a free call with Alex." });
       })
       .finally(function () { go.disabled = false; input.value = ""; });
     }
@@ -154,13 +154,13 @@
         html += '<div class="awa-route"><b>' + esc(d.label || "Start here") + '</b>' +
                 '<span>' + esc(d.why || "") + '</span></div>' +
                 '<div class="awa-cta"><a class="p" href="' + esc(d.url) + '">Open it &rarr;</a>' +
-                (d.call ? '<a href="' + esc(d.call) + '">Join the monthly call</a>' : '') + '</div>';
+                '' + '</div>';
       } else {
         html += '<div class="awa-a">' + esc(d.answer || "").replace(/\n\n+/g, "</p><p>").replace(/^/, "<p>") + "</p></div>";
         var cta = "";
         if (d.tool)    cta += '<a class="p" href="' + esc(d.tool) + '">Open the tool &rarr;</a>';
         if (d.booking) cta += '<a href="' + esc(d.booking) + '">Talk to Alex</a>';
-        if (d.call)    cta += '<a href="' + esc(d.call) + '">Join the monthly call</a>';
+        
         if (cta) html += '<div class="awa-cta">' + cta + "</div>";
       }
       out.innerHTML = html;
