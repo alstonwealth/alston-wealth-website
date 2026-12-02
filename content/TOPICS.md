@@ -37,6 +37,7 @@ Status: `published` · `queued` (written, future date) · `next` · blank (not s
 | 28 | The same savings ran out at 83: why the order of bad years matters (from the YouTube video) | Distribution planning | paycheck builder, longevity check | queued 2026-11-23 |
 | 29 | Should you pay off your mortgage before you retire? (from the YouTube video) | Taxes | mortgage payoff, the window | queued 2026-11-25 |
 | 30 | Is $4 million enough to retire? Why great savers still can't spend it (from the YouTube video) | Distribution planning | paycheck builder, longevity check | queued 2026-11-30 |
+| 31 | Retiring in 2027? Do these 7 things now (from the YouTube video) | Planning | coverage bridge, the window | queued 2026-12-07 |
 
 ## Timely slots
 - Nov–Dec: #21 (year-end checklist), #13 (charitable giving before Dec 31), #23 (open enrollment ends Dec 7)
