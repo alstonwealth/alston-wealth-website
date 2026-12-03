@@ -52,7 +52,16 @@
 .pb-print{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--aw-ink);color:var(--aw-ink);font-family:var(--aw-sans);font-weight:600;font-size:15px;padding:11px 18px;cursor:pointer;margin:4px 0 8px}.pb-print:hover{background:var(--aw-ink);color:#fff}
 @media print{.aw-hd,.aw-ft,.pb-toc,.pb-optin,.pb-bar,.pb-modal,.pb-cta,.pb-print{display:none !important}.pb-hero{background:#fff;color:#000;padding:0 0 12px}.pb-hero h1{color:#000 !important}.pb-hero p,.pb-hero .by{color:#333}.pb-wrap{display:block;padding:0}.pb-body h2{page-break-after:avoid}}
 .pb-fine{font-family:var(--aw-sans);font-size:12.5px;color:var(--aw-on-dk);margin-top:10px}
-.pb-bar{display:none;position:fixed;bottom:16px;right:16px;left:16px;z-index:60}
+.pb-bar{display:none;position:fixed;bottom:16px;right:16px;left:16px;z-index:60;transition:opacity .2s,transform .2s}.pb-bar.off{opacity:0;transform:translateY(20px);pointer-events:none}
+.pb-sample{border:1px solid var(--aw-rule);background:#fff;padding:28px;margin:28px 0;border-radius:6px}
+.pb-sample .k{font-family:var(--aw-sans);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--aw-brass);font-weight:700}
+.pb-sample .big{font-family:var(--aw-sans);font-weight:700;font-size:20px;line-height:1.35;color:var(--aw-ink);border-left:4px solid var(--aw-brass);padding-left:14px;margin:10px 0 18px}
+.pb-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.pb-cards div{background:var(--aw-tint);padding:14px;font-size:14px;line-height:1.35}
+.pb-cards b{display:block;font-family:var(--aw-sans);font-size:24px;color:var(--aw-ink);margin:4px 0}
+.pb-cards span{font-family:var(--aw-sans);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--aw-ink3)}
+@media (max-width:600px){.pb-cards{grid-template-columns:1fr}.pb-sample{padding:20px 14px}.pb-body table{font-size:13.5px}.pb-body td,.pb-body th{padding:8px 7px;overflow-wrap:break-word;hyphens:auto}.pb-body td:last-child{min-width:0}.pb-sample table th:nth-child(4),.pb-sample table td:nth-child(4){display:none}}
+.pb-wrap>*{min-width:0}
 .pb-bar .aw-btn{min-height:42px;padding:0 18px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
 .pb-modal{position:fixed;inset:0;background:rgba(22,35,58,.62);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
 .pb-modal.on{display:flex}
@@ -84,9 +93,10 @@
   <a href="#first-three">3. Your first three years</a>
   <a href="#health">4. Health insurance</a>
   <a href="#social-security">5. Social Security</a>
-  <a href="#tax-window">6. Your cheap-tax window</a>
-  <a href="#leave-it-well">7. Leave it well</a>
+  <a href="#taxes">6. Taxes: pay less for life</a>
+  <a href="#estate">7. Estate: leave it well</a>
   <a href="#plan">8. Your one-page plan</a>
+  <a href="#sample">What a full plan looks like</a>
   <a class="aw-btn aw-btn-ink" href="https://calendly.com/alston-alex/free-call-with-alston-wealth">Book a free call</a>
 </nav>
 
@@ -95,6 +105,7 @@
 <p>For 30 or 40 years, your money had one job: grow. You put some in, it went up and down, and you didn't have to touch it.</p>
 <p>The day you retire, that job changes. Now your savings have to do what your paycheck used to do: show up every month, cover the bills, and keep going for 25 or 30 years. Most people never get told how to make that switch.</p>
 <p>That's what this guide is for. It covers the 8 decisions that turn a pile of savings into a retirement paycheck. You don't need to know anything about investing to use it. Grab a pen. By the last section you'll have a one-page plan.</p>
+<p><strong>First, write down what you want.</strong> Every good plan starts here, and everything else gets measured against it. Most people's list looks something like this: don't run out of money; don't lose what we've built; pay less tax over our lifetime; leave as much as we can to the kids; make sure the one left behind is OK. Put yours in order. When two goals pull against each other later, this list decides.</p>
 <p><strong>Who this is for:</strong> you're within about 10 years of retiring, or you just retired, and you want to know whether your money will last and how to take it out without making expensive mistakes.</p>
 
 <h2 id="spending"><small>Decision 1</small>Know your real spending number</h2>
@@ -124,7 +135,8 @@
 <tr><td>Rental or other income</td><td></td><td></td></tr>
 <tr><th>Total, before savings</th><th></th><th></th></tr>
 </table>
-<p>Now compare it to Decision 1. The gap between what comes in and what you spend is what your savings have to cover each month.</p>
+<p>Now compare it to Decision 1. The gap between what comes in and what you spend is what your savings have to cover each month. We call it <strong>what your savings must produce</strong>, and it's the most important number in your plan.</p>
+<p>Some people find their gap is zero: their Social Security, pension and rent already cover what they spend. That changes everything. Your savings stop being a paycheck and become a cushion for rising costs, taxes, and what you leave behind. The questions shift from "will it last?" to "how do we pay less tax and pass more on?"</p>
 <p><strong>A quick way to check:</strong> many planners start with taking about 4% of your savings in the first year. $500,000 in savings is about $20,000 a year, or about $1,700 a month, before taxes. If your gap is close to that number or below it, you're in good shape. If it's well above, something has to change: when you retire, what you spend, or how the money is set up.</p>
 <div class="pb-do"><b>Do this now</b><ul>
 <li>Look up your Social Security estimate at ssa.gov (it takes 10 minutes)</li>
@@ -141,17 +153,23 @@
 <p>Here's the risk almost nobody talks about: <strong>when</strong> a bad market happens matters more than <strong>whether</strong> it happens.</p>
 <p>If the market drops 20% when you're 50 and still working, you wait it out. If it drops 20% in your first year of retirement, while you're taking money out every month, you're selling at the bottom. The money you sell at the bottom doesn't come back when the market does.</p>
 <p>Two people can retire with the same savings and get the same average return over 25 years, and one runs out years earlier, just because the bad years came first.</p>
+<p><strong>Stress-test your number.</strong> Don't just ask "will my money last at an average return?" Ask: what's the most I could spend each month and still have money left at 95 if the first ten years are bad? Then compare that to what you actually spend. If the bad-decade number is still above your spending, you can relax. If it's below, you know exactly how big the problem is, years before it shows up.</p>
 <p><strong>The fix is simple:</strong> keep 2 to 3 years of the money you'll take out in safe money that doesn't go down when the market does. In a bad year, you live on the safe money and leave the rest alone to recover. In a good year, you refill it.</p>
 <div class="pb-do"><b>Do this now</b><ul>
 <li>Take your monthly gap from Decision 2 and multiply it by 24 to 36</li>
 <li>Check how much of your savings is in money that can't drop in a bad market</li>
 <li>If it's less than that number, plan to move it before you retire, not after</li></ul></div>
 
-<h2 id="health"><small>Decision 4</small>Plan for health insurance, before and after 65</h2>
+<h2 id="health"><small>Decision 4</small>Plan for health costs: before 65, after 65, and long-term care</h2>
 <p><strong>Retiring before 65?</strong> Medicare doesn't start until 65. Until then you're buying your own health insurance, and for a couple it can easily run <strong>over $1,000 a month</strong>. Retire at 62 and that's three years of it, often $36,000 or more, straight out of your savings. Price it before you pick your retirement date, not after.</p>
 <p><strong>After 65, watch the income line.</strong> Your Medicare premium goes up if your income goes over a set line. It looks back two years, so your income this year sets your premium two years from now. For 2027, the line is about $112,000 of income for a single person and about $224,000 for a married couple. Go <strong>one dollar over</strong> and you pay more for the whole year.</p>
 <p>The year you retire is when people trip over this the most: a final bonus, a big withdrawal, or selling an investment can push you over.</p>
+<p><strong>Long-term care is the big one nobody plans for.</strong> Medicare does not pay for it. It covers a short rehab stay after a hospital visit and stops once you stop improving. Day-to-day help with bathing, dressing and eating is paid by you. A year in a nursing home often runs over $100,000 today, and a few years of care can take a third of a couple's savings.</p>
+<p>For married couples, the real risk isn't to the person who needs care. It's to the healthy spouse, who has to live on what's left, often with one Social Security check instead of two.</p>
+<p>Your choices: pay for it from savings (fine if your savings can take the hit), insurance made just for care, or a life insurance policy or annuity with a care benefit built in. The worst choice is not deciding.</p>
 <div class="pb-do"><b>Do this now</b><ul>
+<li>Write down how you'd pay for 3 years of care today: which accounts, and what's left for the healthy spouse</li>
+<li>Check whether any policy you already own has a care benefit</li>
 <li>If you're retiring before 65, get real health insurance quotes for your age and state</li>
 <li>Add that cost to your spending number until 65</li>
 <li>Before any big withdrawal or sale, check whether it pushes you over the income line</li></ul></div>
@@ -168,27 +186,79 @@
 <li>If you're married, ask: what will the survivor live on?</li>
 <li>Decide on purpose, and write down why</li></ul></div>
 
-<h2 id="tax-window"><small>Decision 6</small>Use your cheap-tax window</h2>
-<p>There's often a window of years after you retire where your taxes are the lowest they'll ever be. Your paycheck has stopped, and Social Security and the required withdrawals from your retirement accounts haven't started yet, or are still small.</p>
-<p>Most people waste this window. They take as little as possible, and their untaxed retirement accounts keep growing. Then, in their 70s, the required withdrawals start, stack on top of Social Security, and push them into a higher bracket for the rest of their lives.</p>
-<p><strong>The fix:</strong> during the window, take money out on purpose, filling up the low brackets while they're cheap. You can spend it, move it into a tax-free account, or keep it in savings. For 2027, a married couple pays 12% on taxable income up to about $104,000. Every dollar you move at 12% now could be a dollar you'd otherwise pay 22% or more on later.</p>
-<p><strong>One more thing:</strong> money in a retirement account you've never paid tax on isn't all yours. $500,000 there is really more like $420,000 to $440,000 after taxes. Plan with the after-tax number.</p>
-<div class="pb-do"><b>Do this now</b><ul>
-<li>Write down how much of your savings has never been taxed</li>
-<li>Write down the years between your last paycheck and the start of Social Security and required withdrawals: that's your window</li>
-<li>Plan how much to take out each year of the window</li></ul></div>
+<h2 id="taxes"><small>Decision 6</small>Taxes: pay less over your whole life, not just this year</h2>
+<p>Most people try to pay the least tax <em>this year</em>. That's often how they end up paying the most over their lifetime. Good tax planning in retirement looks at every year at once: yours, the survivor's, and your kids'.</p>
 
-<h2 id="leave-it-well"><small>Decision 7</small>Leave it well</h2>
-<p>This one takes an afternoon, and it can save your family months of headaches.</p>
+<h3>Step 1: Sort your money into three tax buckets</h3>
+<table>
+<tr><th>Bucket</th><th>Going in</th><th>Coming out</th></tr>
+<tr><td><strong>Taxed later</strong><br>Most work retirement accounts</td><td>No tax going in or while it grows</td><td>Every dollar taxed as income. Withdrawals become required in your 70s.</td></tr>
+<tr><td><strong>Taxed as you go</strong><br>Bank and regular investment accounts</td><td>Already taxed</td><td>Only the growth is taxed, at lower rates. Your kids' cost resets when they inherit.</td></tr>
+<tr><td><strong>Never taxed again</strong><br>Tax-free retirement accounts</td><td>Already taxed</td><td>Not taxed at all, and nothing is ever required to come out.</td></tr>
+</table>
+<p>Most people retire with almost everything in the first bucket and almost nothing in the third. That leaves them with no way to control their tax bill later.</p>
+<p>One trap: an annuity bought with money that was already taxed is <strong>not</strong> a retirement account. Its growth is taxed as income when it comes out, and it can't be moved into the tax-free bucket. Know which kind you have.</p>
+
+<h3>Step 2: Find out what your savings will be taxed at later</h3>
+<p>This is the question almost nobody asks. The money in the "taxed later" bucket will be taxed by someone, someday. Who, and at what rate?</p>
 <ul>
-<li><strong>Check every beneficiary.</strong> The name on the account beats what your will says. Old accounts often still list an ex-spouse or a parent who has passed.</li>
-<li><strong>Know how your kids will get it.</strong> Kids who inherit a retirement account usually have to empty it within 10 years and pay the tax on it, often during their own highest-earning years.</li>
-<li><strong>Have the talk before you have to.</strong> Tell your kids where things are, who to call, and what you want. It's easier now than in a hospital waiting room.</li>
+<li><strong>You, in your 70s.</strong> Required withdrawals stack on top of Social Security and push your income up.</li>
+<li><strong>The survivor.</strong> When one spouse passes, the survivor files as single with nearly the same income, and often jumps a bracket.</li>
+<li><strong>Your kids.</strong> Kids who inherit a retirement account usually have to empty it within 10 years, on top of their own paychecks, often in their highest-earning years. For many families, this is the highest rate the money will ever be taxed at.</li>
 </ul>
+<p>Whichever of those rates is highest is the rate to beat.</p>
+
+<h3>Step 3: Move money while it's cheap</h3>
+<p>There's often a window of years after you retire where your taxes are the lowest they'll ever be. Your paycheck has stopped, and Social Security and the required withdrawals haven't started yet, or are still small. Most people waste this window.</p>
+<p>The better move: each year in the window, move some money from the "taxed later" bucket into the "never taxed again" bucket, and pay the tax now, from savings, not from the money you're moving. For 2027, a married couple pays 12% on taxable income up to about $104,000, and 22% above that.</p>
+<p><strong>The test for every dollar:</strong> is the tax I pay today lower than the rate it would be taxed at later (Step 2)? If yes, move it. If no, leave it. Start with the cheapest years first.</p>
+<p><strong>Watch the Medicare line.</strong> Moving money counts as income, and income over the line raises your Medicare premium two years later (Decision 4). Stop a little below it.</p>
+
+<h3>Step 4: Don't miss a required withdrawal</h3>
+<p>Required withdrawals start at 73, or 75 if you were born in 1960 or later. Miss one and the penalty is 25% of what you didn't take out (10% if you fix it quickly). In a year you're moving money to tax-free, the required amount has to come out first, and it can't be moved itself.</p>
+
+<p><strong>One more thing:</strong> money in a retirement account you've never paid tax on isn't all yours. $500,000 there is really more like $400,000 to $440,000 after taxes. Plan with the after-tax number.</p>
 <div class="pb-do"><b>Do this now</b><ul>
-<li>Log in to every account and check the beneficiary</li>
-<li>Make one list of every account, policy and contact, and tell someone where it is</li>
-<li>Put one family conversation on the calendar</li></ul></div>
+<li>Add up how much you have in each of the three buckets</li>
+<li>Write down your cheap-tax window: the years between your last paycheck and the start of Social Security and required withdrawals</li>
+<li>Write down the rate your kids would likely pay if they inherited your retirement accounts</li>
+<li>Mark the year your required withdrawals start</li></ul></div>
+
+<div class="pb-optin">
+  <h3>This is where the real money is.</h3>
+  <p>For many families, a 7-to-10-year plan for moving money while it's cheap saves tens of thousands in lifetime taxes. It takes real math with your numbers. Book a free 30-minute call and we'll look at yours.</p>
+  <a class="aw-btn aw-btn-gold" href="https://calendly.com/alston-alex/free-call-with-alston-wealth">Book a free call</a>
+</div>
+
+<h2 id="estate"><small>Decision 7</small>Estate planning: leave it well</h2>
+<p>This is the part people put off the longest, and it's the part their families pay for. A few afternoons now can save your family months of court, fights and taxes later.</p>
+
+<h3>The documents every couple needs</h3>
+<table>
+<tr><th>Document</th><th>What it does</th></tr>
+<tr><td><strong>Will</strong> (or a will that hands everything to your trust)</td><td>Says who gets what and who's in charge</td></tr>
+<tr><td><strong>Living trust</strong> (for many families)</td><td>Passes things on without going through court, and keeps it private</td></tr>
+<tr><td><strong>Financial power of attorney</strong></td><td>Lets someone pay your bills and manage your money if you can't</td></tr>
+<tr><td><strong>Healthcare directive</strong></td><td>Says what care you want and who decides if you can't speak for yourself</td></tr>
+<tr><td><strong>Beneficiary forms</strong></td><td>Say who gets each retirement account, annuity and life policy</td></tr>
+</table>
+
+<h3>The beneficiary form beats the will</h3>
+<p>This surprises almost everyone. Retirement accounts, annuities and life insurance go to whoever is named on the beneficiary form, no matter what your will says. Old accounts often still list an ex-spouse, a parent who has passed, or no backup at all. For many people, these forms control more money than the will does. Check every one, and name a backup.</p>
+
+<h3>Old documents can do things you didn't mean</h3>
+<p>Laws and families change. A trust written 10 or 15 years ago may split into two trusts when the first spouse dies and lock one of them, so the survivor can't touch it the way they expect. If your documents are more than about 5 years old, or you've moved states, had a death, divorce, marriage or grandkids since, have an estate attorney read them again.</p>
+
+<h3>Leave the kids money, not a tax bill</h3>
+<p>What your kids inherit matters as much as how much. Tax-free money and regular investment accounts usually pass far better than a large "taxed later" retirement account they have to empty in 10 years (Decision 6). The tax planning and the estate planning are really one plan.</p>
+
+<h3>Have the talk before you have to</h3>
+<p>Tell your kids where things are, who to call, and what you want. Make one list of every account, policy, document and contact, and tell someone where it is. It's far easier now than in a hospital waiting room.</p>
+<div class="pb-do"><b>Do this now</b><ul>
+<li>Find your documents and write down the date each one was signed</li>
+<li>Log in to every account and check the beneficiary and the backup</li>
+<li>If anything is more than 5 years old or your family has changed, book an estate attorney review</li>
+<li>Make the one-page list and put one family conversation on the calendar</li></ul></div>
 
 <h2 id="plan"><small>Decision 8</small>Your one-page retirement paycheck plan</h2>
 <p>Bring it all together. Fill this in and keep it somewhere you'll see it.</p>
@@ -196,13 +266,16 @@
 <tr><td>My real yearly spending (Decision 1)</td><td></td></tr>
 <tr><td>Must-haves / nice-to-haves</td><td></td></tr>
 <tr><td>Income before savings (Decision 2)</td><td></td></tr>
-<tr><td>Monthly gap my savings must cover</td><td></td></tr>
+<tr><td>What my savings must produce each month</td><td></td></tr>
 <tr><td>Safe money set aside: 2–3 years (Decision 3)</td><td></td></tr>
 <tr><td>Health insurance until 65, per month (Decision 4)</td><td></td></tr>
 <tr><td>My Medicare income line to stay under</td><td></td></tr>
 <tr><td>Social Security: who claims when, and why (Decision 5)</td><td></td></tr>
-<tr><td>My cheap-tax window: years, and how much to take out each year (Decision 6)</td><td></td></tr>
-<tr><td>Beneficiaries checked? Family talk done? (Decision 7)</td><td></td></tr>
+<tr><td>How I'd pay for long-term care (Decision 4)</td><td></td></tr>
+<tr><td>My three tax buckets: taxed later / as you go / never taxed (Decision 6)</td><td></td></tr>
+<tr><td>My cheap-tax window: years, and how much to move each year (Decision 6)</td><td></td></tr>
+<tr><td>Year my required withdrawals start</td><td></td></tr>
+<tr><td>Documents up to date? Beneficiaries and backups checked? Family talk done? (Decision 7)</td><td></td></tr>
 </table>
 <p>If you can fill in every row, you're further along than most people who retire.</p>
 <p><button class="pb-print" type="button" onclick="window.print()">&#128424; Print this guide or save it as a PDF</button></p>
@@ -215,13 +288,31 @@
 <p><strong>Your first year retired</strong></p>
 <ul><li>Start your paycheck from savings on purpose, not just when you need it</li><li>Start using your cheap-tax window</li><li>Check every beneficiary</li></ul>
 
-<div class="pb-optin">
-  <h3>Want me to look at your numbers?</h3>
-  <p>Book a free 30-minute call. We'll go through your own spending, income and taxes together, by video.</p>
+<h2 id="sample">What a full plan from us looks like</h2>
+<p>This guide gets you most of the way. The last part takes real math with your own numbers: the stress test, the year-by-year tax plan, what reaches your kids. That's what we build for families. Here's the first page of one, for a made-up couple, Tom and Linda:</p>
+<div class="pb-sample">
+  <div class="k">Tom &amp; Linda's plan on one page</div>
+  <div class="big">You will not run out of money. Move about $60,000 a year to tax-free for six years, starting this year, so more reaches your kids.</div>
+  <table>
+  <tr><th>Their money</th><th>Its job</th><th>What we recommend</th><th>The trade-off</th></tr>
+  <tr><td>Tom's work retirement account</td><td>Their paycheck, then the kids</td><td>Move some to tax-free each year while their rate is low</td><td>Tax now, instead of more later</td></tr>
+  <tr><td>Linda's old annuity</td><td>Safe money</td><td>Its term ended, so it can move with no charge. Decide its job first.</td><td>Depends on where it goes</td></tr>
+  <tr><td>Savings account</td><td>Emergencies and the tax bill</td><td>Keep. It pays the tax on each year's move.</td><td>Earns less</td></tr>
+  </table>
+  <div class="pb-cards">
+    <div><span>Savings must produce</span><b>$2,800/mo</b>after Social Security</div>
+    <div><span>Even after a bad first decade</span><b>$4,100/mo</b>could still be spent, with money left at 95</div>
+    <div><span>Less tax over their lifetime</span><b>Tens of thousands</b>for them and their kids</div>
+  </div>
+  <p style="margin:0"><strong>Next step:</strong> approve this year's move to tax-free, check every beneficiary form, and have the attorney update their 2014 trust.</p>
+</div>
+<p>Behind that page: their goals, a stress test, long-term care, a year-by-year tax plan, their required withdrawals, and an estate checklist. Every section in this guide, done with their numbers.</p>
+
+<div class="pb-optin" id="call">
+  <h3>Want this for your own numbers?</h3>
+  <p>It starts with a free 30-minute video call. Tell me what you're trying to do, and I'll show you where you stand and what I'd look at first. No cost, no pressure.</p>
   <a class="aw-btn aw-btn-gold" href="https://calendly.com/alston-alex/free-call-with-alston-wealth">Book a free call</a>
 </div>
-
-<p>— Alex</p>
 </article>
 </div>
 </div>
@@ -230,5 +321,8 @@
 <div class="pb-bar"><a class="aw-btn aw-btn-gold" href="https://calendly.com/alston-alex/free-call-with-alston-wealth">Book a free call</a></div>
 
 <!--AW:FOOTER-->
+<script>
+(function(){var bar=document.querySelector('.pb-bar');if(!bar||!('IntersectionObserver' in window))return;var seen=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?seen.add(e.target):seen.delete(e.target)});bar.classList.toggle('off',seen.size>0)});document.querySelectorAll('.pb-optin,.aw-ft').forEach(function(el){io.observe(el)})})();
+</script>
 </body>
 </html>
