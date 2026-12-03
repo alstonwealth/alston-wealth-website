@@ -17,7 +17,7 @@
 .pb-hero h1{color:#fff !important;font-size:clamp(36px,5vw,58px);line-height:1.06;letter-spacing:-.01em;max-width:15em;margin:10px 0 18px}
 .pb-hero p{color:var(--aw-on-dk2);font-size:20px;max-width:34em;margin:0 0 28px}
 .pb-hero .by{display:flex;gap:14px;align-items:center;font-family:var(--aw-sans);font-size:14.5px;color:var(--aw-on-dk)}
-.pb-hero .by img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--aw-brass-lt)}
+.pb-hero .by img{width:52px;height:52px;flex:0 0 52px;border-radius:50%;object-fit:cover;border:2px solid var(--aw-brass-lt)}
 .pb-wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:64px;padding:56px 0 80px}
 .pb-toc{position:sticky;top:96px;align-self:start;font-family:var(--aw-sans);font-size:14px}
 .pb-toc b{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--aw-ink3);margin-bottom:12px}
@@ -49,7 +49,7 @@
 .pb-form input{flex:1 1 180px;min-height:48px;padding:0 14px;font-size:16px;border:1px solid #C9C3B6;border-radius:3px;font-family:var(--aw-sans)}
 .pb-form button{flex:0 0 auto;cursor:pointer}
 .pb-frame{background:#fff;border-radius:4px;padding:6px}
-.pb-print{background:none;border:1px solid var(--aw-line-dk);color:var(--aw-on-dk2);font-family:var(--aw-sans);font-size:14px;padding:8px 14px;cursor:pointer;margin-left:18px}
+.pb-print{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--aw-ink);color:var(--aw-ink);font-family:var(--aw-sans);font-weight:600;font-size:15px;padding:11px 18px;cursor:pointer;margin:4px 0 8px}.pb-print:hover{background:var(--aw-ink);color:#fff}
 @media print{.aw-hd,.aw-ft,.pb-toc,.pb-optin,.pb-bar,.pb-modal,.pb-cta,.pb-print{display:none !important}.pb-hero{background:#fff;color:#000;padding:0 0 12px}.pb-hero h1{color:#000 !important}.pb-hero p,.pb-hero .by{color:#333}.pb-wrap{display:block;padding:0}.pb-body h2{page-break-after:avoid}}
 .pb-fine{font-family:var(--aw-sans);font-size:12.5px;color:var(--aw-on-dk);margin-top:10px}
 .pb-bar{display:none;position:fixed;bottom:16px;right:16px;left:16px;z-index:60}
@@ -71,7 +71,7 @@
     <div class="aw-eyebrow">Free guide</div>
     <h1>The Retirement Paycheck Playbook</h1>
     <p>How to turn your savings into a paycheck that lasts: the 8 decisions to make before your last day at work.</p>
-    <div class="by"><img src="images/headshot-alex.jpg" alt="" onerror="this.remove()"><span>By Alex Alston, Lead Advisor, Alston Wealth</span><button class="pb-print" type="button" onclick="window.print()">Print or save as PDF</button></div>
+    <div class="by"><img src="images/headshot-alex.jpg" alt="" onerror="this.remove()"><span>By Alex Alston, Lead Advisor, Alston Wealth</span></div>
   </div>
 </section>
 
@@ -205,6 +205,7 @@
 <tr><td>Beneficiaries checked? Family talk done? (Decision 7)</td><td></td></tr>
 </table>
 <p>If you can fill in every row, you're further along than most people who retire.</p>
+<p><button class="pb-print" type="button" onclick="window.print()">&#128424; Print this guide or save it as a PDF</button></p>
 
 <h2 id="timeline">Your timeline</h2>
 <p><strong>5 years out</strong></p>
