@@ -6,3 +6,4 @@ Publish-day rebuilds (a change here makes Netlify rebuild so dated posts go live
 2026-11-23 publish: same-savings-ran-out-at-83
 2026-11-25 publish: pay-off-mortgage-before-retirement
 2026-11-30 publish: is-4-million-enough-to-retire
+2026-12-03 playbook page added (unlisted)
