@@ -96,7 +96,7 @@
       '</b><span>' +
         (MODE === "router"
           ? "Ask what's on your mind and I'll point you to the right place."
-          : "I can explain how any of this works. I can't advise — that's Alex's job.") +
+          : "I can explain how any of this works. I can't advise — that's what our advisors are for.") +
       '</span></div>' +
       '<div class="awa-b">' +
         '<div class="awa-row">' +
@@ -142,7 +142,7 @@
       .then(function (r) { return r.json(); })
       .then(function (d) { render(q, d); })
       .catch(function () {
-        render(q, { kind: "handoff", answer: "I couldn't reach the assistant just now. Worth bringing to a free call with Alex." });
+        render(q, { kind: "handoff", answer: "I couldn't reach the assistant just now. Worth bringing to a free call with one of our advisors." });
       })
       .finally(function () { go.disabled = false; input.value = ""; });
     }
@@ -159,7 +159,7 @@
         html += '<div class="awa-a">' + esc(d.answer || "").replace(/\n\n+/g, "</p><p>").replace(/^/, "<p>") + "</p></div>";
         var cta = "";
         if (d.tool)    cta += '<a class="p" href="' + esc(d.tool) + '">Open the tool &rarr;</a>';
-        if (d.booking) cta += '<a href="' + esc(d.booking) + '">Talk to Alex</a>';
+        if (d.booking) cta += '<a href="' + esc(d.booking) + '">Talk to an advisor</a>';
         
         if (cta) html += '<div class="awa-cta">' + cta + "</div>";
       }
