@@ -13,3 +13,9 @@
 
 # Secure document upload: short address for links sent to clients.
 /upload  /secure-upload  301
+
+# Ad short links (temporary). No "!" so a real page at these paths would always win.
+/clarity   https://retirement.alexalstonadvisor.com/clarity-apply  302
+/clarity/  https://retirement.alexalstonadvisor.com/clarity-apply  302
+/book      https://api.leadconnectorhq.com/widget/bookings/annuity-clarity-call-alex-andrew  302
+/book/     https://api.leadconnectorhq.com/widget/bookings/annuity-clarity-call-alex-andrew  302
